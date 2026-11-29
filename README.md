@@ -30,6 +30,16 @@
 
 # Alerte Enlèvement
 
+[![Release](https://img.shields.io/github/v/release/Marlboro62/ha-child-alert)](https://github.com/Marlboro62/ha-child-alert/releases)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/ha-child-alert)](LICENSE)
+[![Home Assistant 2025.1+](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/ha-child-alert/validate.yml?branch=main&label=CI)](https://github.com/Marlboro62/ha-child-alert/actions/workflows/validate.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/ha-child-alert)](https://github.com/Marlboro62/ha-child-alert/commits/main)
+[![Forum HACF](https://img.shields.io/badge/forum-HACF-green.svg)](https://forum.hacf.fr/t/84944)
+
 <img src="images/brand/icon-256.png" alt="Icône Alerte Enlèvement" width="128" align="right">
 
 Intégration et carte Home Assistant pour être prévenu quand une **alerte d'enlèvement d'enfant** est déclenchée dans votre pays : **Alerte Enlèvement** (France), **Child Alert** (Belgique), **AMBER Alert** (Canada, États-Unis, Pays-Bas, Luxembourg, Australie), **Child Rescue Alert** (Royaume-Uni)…
