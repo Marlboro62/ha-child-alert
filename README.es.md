@@ -127,4 +127,4 @@ Solo a través de los [issues de GitHub](https://github.com/Marlboro62/ha-child-
 
 ## Licencia
 
-MIT. Las alertas siguen siendo propiedad de sus emisores (autoridades, medios); la integración no guarda ninguna copia más allá de la alerta en curso.
+[MIT](LICENSE) © 2026 Marlboro62. Las alertas siguen siendo propiedad de sus emisores (autoridades, medios); la integración no guarda ninguna copia más allá de la alerta en curso.
