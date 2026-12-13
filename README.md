@@ -137,4 +137,4 @@ Uniquement par les [Issues GitHub](https://github.com/Marlboro62/ha-child-alert/
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Marlboro62. Les alertes restent la propriété de leurs émetteurs (autorités, médias) ; l'intégration n'en garde aucune copie au-delà de l'alerte en cours.
+[AGPL-3.0](LICENSE) © 2026 Marlboro62. Les alertes restent la propriété de leurs émetteurs (autorités, médias) ; l'intégration n'en garde aucune copie au-delà de l'alerte en cours.

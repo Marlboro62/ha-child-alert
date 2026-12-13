@@ -127,4 +127,4 @@ Alleen via de [GitHub-issues](https://github.com/Marlboro62/ha-child-alert/issue
 
 ## Licentie
 
-[MIT](LICENSE) © 2026 Marlboro62. De alarmen blijven eigendom van wie ze uitgeeft (overheid, media); de integratie bewaart geen kopie buiten het lopende alarm.
+[AGPL-3.0](LICENSE) © 2026 Marlboro62. De alarmen blijven eigendom van wie ze uitgeeft (overheid, media); de integratie bewaart geen kopie buiten het lopende alarm.
