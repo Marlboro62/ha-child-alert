@@ -31,7 +31,6 @@
 # Alerte Enlèvement
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/ha-child-alert)](https://github.com/Marlboro62/ha-child-alert/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/ha-child-alert)](LICENSE)
 [![Home Assistant 2025.1+](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -88,7 +87,7 @@ Un pays manque ? Proposez-le dans les [Issues GitHub](https://github.com/Marlbor
 
 ## Installation
 
-1. **Paramètres › Marketplace** (ou HACS avant la 2026.11) : cherchez **Alerte Enlèvement**, installez-la, puis redémarrez Home Assistant.
+1. **Paramètres › Marketplace** (appelé HACS avant la version 2026.11) : cherchez **Alerte Enlèvement**, installez-la, puis redémarrez Home Assistant.
 2. **Paramètres › Appareils et services › Ajouter une intégration** › **Alerte Enlèvement**, puis choisissez votre pays (le pays de Home Assistant est proposé par défaut). Aux États-Unis, choisissez ensuite votre État, ou « — » pour tous.
 
 Vous pouvez ajouter l'intégration plusieurs fois pour suivre plusieurs pays (par exemple France et Belgique pour un frontalier).
