@@ -58,6 +58,12 @@ Fait pour : 🇫🇷 France · 🇧🇪 Belgique (Wallonie, Bruxelles) · 🇨�
 
 > **Intégration non officielle**, sans lien avec les autorités ni avec les médias cités. Elle ne remplace pas les canaux officiels (FR-Alert, Wireless Emergency Alerts, En Alerte…). En cas d'information, appelez toujours le **numéro indiqué dans l'alerte** et n'intervenez pas vous-même.
 
+| Aucune alerte | Alerte en cours (exemple fictif) |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/Marlboro62/ha-child-alert/main/images/carte-calme.png" alt="Aucune alerte" width="300"> | <img src="https://raw.githubusercontent.com/Marlboro62/ha-child-alert/main/images/carte-alerte.png" alt="Alerte en cours (exemple fictif)" width="300"> |
+
+*Aperçus réalisés avec la démo et des valeurs fictives.*
+
 ## Pays et sources
 
 | Pays | Alerte | Source | Numéro affiché |
